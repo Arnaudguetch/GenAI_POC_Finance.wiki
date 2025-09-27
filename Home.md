@@ -12,4 +12,4 @@ Dans cette section, nous allons suivre étapes par étapes les différentes acti
 
 ### Are you ready to start the worflows ? I am ready to start, let's go then and work together....
 
-Click to the "Plan détaillé" section please, then scroll different sections that you need to know and learn about the POC
+Click to the "Plan détaillé du projet" section please, then scroll different sections that you need to know and learn about the POC
