@@ -70,8 +70,9 @@ Once all the images (seven images) are launched, log in to different application
    - STREAMLIT : localhost:8501
    - JENKINS : localhost:8888
 
-> On Jenkins, log in and fill in the parameters, then launch a build on a branch to see the progress of the POC builds.
+> 
+  - On Jenkins, log in and fill in the parameters, then launch a build on a branch to see the progress of the POC builds.
 
-  Log in to MLFLOW to see the model created with its components
+  - Log in to MLFLOW to see the model created with its components
 
- Log in to MLFLOW to see the model created with its components 
+  - Log in to MLFLOW to see the model created with its components 
