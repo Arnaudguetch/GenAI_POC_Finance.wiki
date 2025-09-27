@@ -64,6 +64,10 @@ Switch to one of the three branches, I recommend develop-branch or master then r
 
 I forgot, you need to log into the Docker desktop first
 
-Once all the images (seven images) are launched, log in to different applications : 
+Once all the images (seven images) are launched, log in to different applications to see the results : 
+
+   - MLFLOW : localhost:8083
+   - STREAMLIT : localhost:8501
+   - JENKINS : localhost:8888
 
 
