@@ -8,7 +8,7 @@ In this section we have to know the main goal of the differents concept used to 
 
 > Idée POC GenAI :
 
->      **Inputs** : assets(customers data): profil, payment history, revenu, etc.
+>      *Inputs* : assets(customers data): profil, payment history, revenu, etc.
 
 >      **GenAI** : offer a **risk _**scoring****_ or recommandations to _**octroi**_
 
