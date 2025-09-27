@@ -10,7 +10,7 @@ In this section we have to know the main goal of the differents concept used to 
 
      1. Inputs : assets(customers data): profil, payment history, revenu, etc.
      2. GenAI : offer a risk scoring or recommandations to octroi
-     3. Outputs** : décision “Succed / Failed / Need extra informations” + synthetic explanation by IA
+     3. Outputs : décision “Succed / Failed / Need extra informations” + synthetic explanation by IA
      4. Possible technick :
 
          1. Classification supervisée with a scoring model 
