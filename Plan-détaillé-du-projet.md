@@ -52,7 +52,7 @@ Follow my GitHub link: https://github.com/Arnaudguetch/GenAI_POC_Finance.git, co
 
 #### 2 -)
 
-Create a .env file at the root of the GenAI_POC_Finance folder in which you put this parameter : OPENAI_API_KEY="...." without this parameter the POC will not be able to launch.
+Create a .env file at the root of the GenAI_POC_Finance folder in which you put this parameter : OPENAI_API_KEY="...." and save it, without this parameter the POC will not be able to launch.
 
 If you don't have the key, you must create an OPENAI account and create a key that begins with sk-..... and put it in the .env.
 
