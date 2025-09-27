@@ -10,6 +10,6 @@ Ici il s'agit de présenter les différentes concepts utiles pour le déroulemen
 
 Dans cette section, nous allons suivre étapes par étapes les différentes actions pour démarrer le POC.
 
-### Are you ready to start the worflows ? I am ready to start and let's go then....
+### Are you ready to start the worflows ? I am ready to start, let's go then and work together....
 
 Click to the "Plan détaillé" section please, then scroll different sections that you need to know and learn about the POC
