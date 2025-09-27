@@ -48,4 +48,10 @@ First you have to follow all these steps to reach the end.
 
 #### 1 -) 
 
-You have to follow my github link : link https://github.com/Arnaudguetch/GenAI_POC_Finance.git, copy  and clone it on your folder. Then open the folder on Vscode.
+Follow my GitHub link: https://github.com/Arnaudguetch/GenAI_POC_Finance.git, copy and clone it into your folder. Then open the folder in Vscode.
+
+#### 2 -)
+
+Create a .env file at the root of the GenAI_POC_Finance folder in which you put this parameter: OPENAI_API_KEY="...." without this parameter the POC will not be able to launch.
+
+If you don't have the key, so you have to create an accoumpt OPENAI and create a key that with sk-..... and put it into the .env
