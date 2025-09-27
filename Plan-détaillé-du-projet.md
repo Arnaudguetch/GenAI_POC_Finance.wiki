@@ -8,12 +8,10 @@ In this section we have to know the main goal of the differents concept used to 
 
 > Idée POC GenAI :
 
-     1 .Inputs : assets(customers data): profil, payment history, revenu, etc.
+     1. Inputs : assets(customers data): profil, payment history, revenu, etc.
      2. GenAI : offer a **risk _**scoring****_ or recommandations to _**octroi**_
-
->      **Outputs** : décision “Succed / Failed / Need extra informations” + synthetic explanation by IA
-
->      **Possible technick** :
+     3. Outputs** : décision “Succed / Failed / Need extra informations” + synthetic explanation by IA
+     4. Possible technick :
 
          1. Classification supervisée with a scoring model 
          2. Generation of explanatory text recommandations for decision makers
