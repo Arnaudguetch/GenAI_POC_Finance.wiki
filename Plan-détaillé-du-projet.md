@@ -48,4 +48,4 @@ First you have to follow all these steps to reach the end.
 
 #### 1 -) 
 
-You have to follow my github link [!Github-Arnaud](link https://github.com/Arnaudguetch/GenAI_POC_Finance.git), copy  and clone it on your folder. Then open the folder on Vscode.
+You have to follow my github link : link https://github.com/Arnaudguetch/GenAI_POC_Finance.git, copy  and clone it on your folder. Then open the folder on Vscode.
