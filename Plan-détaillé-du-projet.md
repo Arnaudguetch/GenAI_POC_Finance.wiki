@@ -46,4 +46,6 @@ First, in this section we have to know the main goal of the differents concept u
 How do we start and build the POC step by step ? That is the question.
 First you have to follow all these steps to reach the end.
 
-#### 1 - You have to follow my github link [!Github-Arnaud](link https://github.com/Arnaudguetch/GenAI_POC_Finance.git), copy  and clone it on your folder. Then open the folder on Vscode.
+#### 1 -) 
+
+You have to follow my github link [!Github-Arnaud](link https://github.com/Arnaudguetch/GenAI_POC_Finance.git), copy  and clone it on your folder. Then open the folder on Vscode.
