@@ -52,6 +52,18 @@ Follow my GitHub link: https://github.com/Arnaudguetch/GenAI_POC_Finance.git, co
 
 #### 2 -)
 
-Create a .env file at the root of the GenAI_POC_Finance folder in which you put this parameter: OPENAI_API_KEY="...." without this parameter the POC will not be able to launch.
+Create a .env file at the root of the GenAI_POC_Finance folder in which you put this parameter : OPENAI_API_KEY="...." without this parameter the POC will not be able to launch.
 
-If you don't have the key, so you have to create an accoumpt OPENAI and create a key that with sk-..... and put it into the .env
+If you don't have the key, you must create an OPENAI account and create a key that begins with sk-..... and put it in the .env.
+
+#### 3 -)
+Switch to one of the three branches, I recommend develop-branch or master then run : 
+  
+   - docker-compose build
+   - docker-compose up -d
+
+I forgot, you need to log into the Docker desktop first
+
+Once all the images (seven images) are launched, log in to different applications : 
+
+
